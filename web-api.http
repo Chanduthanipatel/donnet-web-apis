@@ -1,0 +1,45 @@
+### Variables for different environments
+@web_api_HostAddress = http://localhost:5246
+@web_api_HostAddress_Https = https://localhost:7042
+@contentType = application/json
+
+### OpenAPI Documentation
+GET {{web_api_HostAddress}}/openapi/v1.json
+Accept: {{contentType}}
+
+###
+
+### Get All Customers
+GET {{web_api_HostAddress}}/api/customers
+Accept: {{contentType}}
+
+###
+
+### Get Customer by ID
+GET {{web_api_HostAddress}}/customers/1
+Accept: {{contentType}}
+
+###
+
+### Create New Customer
+POST {{web_api_HostAddress}}/customers
+Content-Type: {{contentType}}
+
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com"
+}
+
+###
+
+### Update Customer
+PUT {{web_api_HostAddress}}/customers/1
+Content-Type: {{contentType}}
+
+{
+  "name": "John Doe Updated",
+  "email": "john.updated@example.com"
+}
+
+###
+
